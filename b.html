@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bavna Anandan | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f172a;color:#e5e7eb;line-height:1.6}
+a{color:#38bdf8;text-decoration:none}
+
+header{
+position:sticky;
+top:0;
+background:#020617;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+z-index:100
+}
+
+header h1{color:#38bdf8}
+nav a{margin-left:20px;font-weight:500}
+
+section{padding:80px 40px}
+
+.hero{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center
+}
+
+.hero h2{font-size:40px;margin-bottom:10px}
+
+.btn{
+background:#38bdf8;
+color:#020617;
+padding:10px 20px;
+border-radius:8px;
+margin-top:20px;
+display:inline-block;
+font-weight:600
+}
+
+.about,.skills,.projects,.education,.training,.contact{
+max-width:1000px;
+margin:auto
+}
+
+.skills ul{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+list-style:none;
+margin-top:20px
+}
+
+.skills li{
+background:#020617;
+padding:15px;
+border-radius:10px;
+text-align:center
+}
+
+.card{
+background:#020617;
+padding:20px;
+border-radius:12px;
+margin-top:20px
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:20px
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:8px
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px
+}
+
+@media(max-width:600px){
+.hero h2{font-size:28px}
+header{padding:15px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bavna G A</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#training">Training</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Hi, I'm Bavna Anandan</h2>
+<p>BCA Student | Aspiring Software Developer</p>
+<a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+<h2>About Me</h2>
+<p>
+I am a dedicated BCA student with a strong interest in Web Development and programming. 
+I enjoy creating responsive websites and learning new technologies to improve my technical 
+and problem-solving skills. I am passionate about building practical projects and eager 
+to begin my career in the IT industry as a software developer.
+</p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="education">
+<h2>Education</h2>
+
+<div class="card">
+<h3>Bachelor of Computer Applications (BCA)</h3>
+<p>Currently Pursuing</p>
+<p>2024 – 2027</p>
+</div>
+
+<div class="card">
+<h3>Higher Secondary Education</h3>
+<p>ST.Joseph's Girls Higher Secondary School.</p>
+<p>Completed in 2024</p>
+</div>
+
+</section>
+
+<!-- TRAINING -->
+<section id="training" class="training">
+<h2>Training</h2>
+
+<div class="card">
+<h3>NCVTE Diploma in Web Designing</h3>
+</div>
+
+<div class="card">
+<h3>JavaScript Framework</h3>
+</div>
+
+<div class="card">
+    <h3>Workshop on Powerbi & Python</h3>
+</div>
+
+<div class="card">
+    <h3> Workshop on DATA ANALYTICS-Brainstorming Agent program</h3>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+<h2>Skills</h2>
+<h2>TECHNICAL SKILLS</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Java</li>
+<li>SQL</li>
+</ul>
+<h2>SOFT SKILLS</h2>
+<ul>
+<li>Communication</li>
+<li>Teamwork</li>
+<li>Problem solving</li>
+</ul>
+<h3>TOOLS</h3>
+<ul>
+    <li>Canva</li>
+    <li>VS Code</li>
+    <li>Github</li>
+    <li>MS Office</li>
+</ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Tailor Shop Website</h3>
+<p>A responsive website for a tailoring business using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+    <h3>Student Registration Form</h3>
+    <p>A website for student Registration login</p>
+</div>
+
+<div class="card">
+<h3>Weather App</h3>
+<p>A simple weather application showing live weather details.</p>
+</div>
+
+<div class="card">
+    <h3>Personal portfolio website</h3>
+    <p>A portfolio website to showcase my personal information.</p>
+</div>
+
+<div class="card">
+    <h3>CyberSecurity Awareness Website</h3>
+    <p>A website that explains about online threads and safety protection.</p>
+</div>
+
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+<h2>Contact Me</h2>
+
+<form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+<input type="text" placeholder="Your Name" required />
+<input type="email" placeholder="Your Email" required />
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Bavna Anandan | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
